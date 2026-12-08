@@ -18,7 +18,7 @@ The goal is to uncover patterns in customer trends, purchasing behavior, and bus
 - Stored and queried data using SQLite and SQL
 - Built an interactive Power BI dashboard
 - Documented business findings and analysis in a professional format
-  
+   
 
 ## 📌 Project Overview
    
